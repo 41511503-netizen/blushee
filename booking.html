@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Booking | BLUSHÉ</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff9f7;
+            color: #59413f;
+            font-family: Georgia, serif;
+        }
+
+        .navbar {
+            background-color: #684b4b;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: #fff5f2 !important;
+        }
+
+        .nav-link:hover {
+            color: #e9bfc0 !important;
+        }
+
+        .page-header {
+            background-color: #ead5d1;
+            color: #684b4b;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .section-title {
+            color: #684b4b;
+            letter-spacing: 2px;
+        }
+
+        .booking-card {
+            background-color: white;
+            border: none;
+            border-radius: 12px;
+        }
+
+        .form-label {
+            color: #684b4b;
+            font-weight: bold;
+        }
+
+        .form-control,
+        .form-select {
+            border: 1px solid #dfc6c2;
+            padding: 11px;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #a97878;
+            box-shadow: 0 0 0 0.2rem rgba(169, 120, 120, 0.2);
+        }
+
+        .btn-blush {
+            background-color: #a97878;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+        }
+
+        .btn-blush:hover {
+            background-color: #684b4b;
+            color: white;
+        }
+
+        footer {
+            background-color: #684b4b;
+            color: #fff5f2;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            BLUSHÉ
+        </a>
+
+        <button class="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="booking.html">Booking</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+
+    <h1>Book Your Appointment</h1>
+
+    <p class="lead mb-0">
+        Your perfect makeup look is just one appointment away.
+    </p>
+
+</section>
+
+<!-- MAKEUP PACKAGE TABLE -->
+<section class="container py-5">
+
+    <h2 class="section-title text-center mb-3">
+        Makeup Packages & Pricing
+    </h2>
+
+    <p class="text-center mb-4">
+        Explore our makeup services and find your perfect look.
+    </p>
+
+    <div class="table-responsive">
+
+        <table class="table table-bordered table-striped table-hover text-center align-middle">
+
+            <thead style="background-color: #684b4b; color: white;">
+                <tr>
+                    <th>No.</th>
+                    <th>Makeup Package</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>Natural Makeup</td>
+                    <td>Fresh and effortless everyday look</td>
+                    <td>NT$ 1,200</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Soft Glam Makeup</td>
+                    <td>Elegant and radiant appearance</td>
+                    <td>NT$ 1,600</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Full Glam Makeup</td>
+                    <td>Bold and glamorous finish</td>
+                    <td>NT$ 2,000</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Bridal Makeup</td>
+                    <td>Special makeup for weddings</td>
+                    <td>NT$ 3,500</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Graduation Makeup</td>
+                    <td>Beautiful look for graduation day</td>
+                    <td>NT$ 1,500</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Party Makeup</td>
+                    <td>Glamorous look for special events</td>
+                    <td>NT$ 1,800</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- BOOKING FORM -->
+<section class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-12 col-lg-8">
+
+            <div class="booking-card shadow-sm p-4 p-md-5">
+
+                <h2 class="section-title text-center mb-3">
+                    Appointment Form
+                </h2>
+
+                <p class="text-center mb-5">
+                    Please fill in your details below.
+                </p>
+
+
+                <form>
+
+                    <!-- NAME -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                            class="form-control"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                            class="form-control"
+                            placeholder="example@email.com"
+                            required>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Phone Number
+                        </label>
+
+                        <input type="tel"
+                            class="form-control"
+                            placeholder="+886 912 345 678"
+                            required>
+
+                    </div>
+
+
+                    <!-- MAKEUP SERVICE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Choose Your Makeup Service
+                        </label>
+
+                        <select class="form-select" required>
+
+                            <option value="" selected disabled>
+                                Select a makeup package
+                            </option>
+
+                            <option>
+                                Natural Makeup - NT$ 1,200
+                            </option>
+
+                            <option>
+                                Soft Glam Makeup - NT$ 1,600
+                            </option>
+
+                            <option>
+                                Full Glam Makeup - NT$ 2,000
+                            </option>
+
+                            <option>
+                                Bridal Makeup - NT$ 3,500
+                            </option>
+
+                            <option>
+                                Graduation Makeup - NT$ 1,500
+                            </option>
+
+                            <option>
+                                Party Makeup - NT$ 1,800
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- DATE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Preferred Date
+                        </label>
+
+                        <input type="date"
+                            class="form-control"
+                            required>
+
+                    </div>
+
+
+                    <!-- TIME -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Preferred Time
+                        </label>
+
+                        <select class="form-select" required>
+
+                            <option value="" selected disabled>
+                                Select your preferred time
+                            </option>
+
+                            <option>09:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>01:00 PM</option>
+                            <option>02:00 PM</option>
+                            <option>03:00 PM</option>
+                            <option>04:00 PM</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- PEOPLE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Number of People
+                        </label>
+
+                        <select class="form-select" required>
+
+                            <option value="" selected disabled>
+                                Select number of people
+                            </option>
+
+                            <option>1 Person</option>
+                            <option>2 People</option>
+                            <option>3 People</option>
+                            <option>4 People</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- SPECIAL REQUEST -->
+                    <div class="mb-4">
+
+                        <label class="form-label">
+                            Special Requests
+                        </label>
+
+                        <textarea class="form-control"
+                            rows="4"
+                            placeholder="Tell us about your desired makeup look, event, or special requests..."></textarea>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+                    <div class="text-center">
+
+                        <button type="submit"
+                            class="btn btn-blush">
+                            Submit Booking
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BOOKING NOTE -->
+<section class="text-center py-5"
+    style="background-color:#f3e4e1;">
+
+    <div class="container">
+
+        <h3 class="section-title">
+            A Little Note
+        </h3>
+
+        <p>
+            Your appointment is subject to confirmation.
+            We will contact you to confirm your booking details.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center py-4 mt-5">
+
+    <h5>BLUSHÉ</h5>
+
+    <p class="mb-1">Beauty Begins With You</p>
+
+    <small>
+        © 2026 BLUSHÉ Makeup Artist Studio.
+        All Rights Reserved.
+    </small>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
